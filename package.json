@@ -1,0 +1,19 @@
+{
+  "name": "shopline-ig-protocol",
+  "version": "1.0.0",
+  "description": "SHOPLINE IG Username Binding Automation",
+  "main": "scripts/shopline-ig-bind.ts",
+  "scripts": {
+    "start": "npx playwright test --config=playwright.config.ts",
+    "bind": "tsx scripts/shopline-ig-bind.ts"
+  },
+  "dependencies": {
+    "playwright": "^1.42.0",
+    "dotenv": "^16.4.5"
+  },
+  "devDependencies": {
+    "@types/node": "^20.11.0",
+    "tsx": "^4.7.0",
+    "typescript": "^5.3.0"
+  }
+}

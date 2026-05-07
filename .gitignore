@@ -1,0 +1,18 @@
+# Dependencies
+node_modules/
+
+# Environment files (contain credentials!)
+.env
+.env.local
+.env.*.local
+
+# Log files
+protocols/*.md
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# IDE
+. Cursor/
+cursor/
